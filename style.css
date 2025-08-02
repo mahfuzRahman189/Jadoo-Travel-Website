@@ -1,0 +1,666 @@
+/* page 1 css */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #5E6282;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Volkhov', serif;
+    color: #181E4B;
+}
+
+.navbar {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #181E4B;
+}
+
+.nav-item {
+    margin-left: 1.5rem;
+    margin-right: 1.5rem;
+}
+
+.nav-link {
+    color: #212832;
+    font-weight: 500;
+}
+
+.signup-btn {
+    border: 1px solid #212832;
+    border-radius: 5px;
+    padding: 0.5rem 1.25rem;
+}
+
+.header-background {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 6rem; 
+    background-image: url('assets/header-bg.png');
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: 70%;
+}
+
+main {
+    padding-top: 2rem;
+}
+
+.hero-subheading {
+    color: #DF6951;
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-heading {
+    font-size: 5.25rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+}
+
+.hero-highlight {
+    position: relative;
+    display: inline-block;
+}
+
+.hero-highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    right: 0;
+    height: 12px;
+    background-image: url('../assets/customisation.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.hero-paragraph {
+    font-size: 1rem;
+    line-height: 1.8;
+    max-width: 80%;
+    margin-bottom: 2.5rem;
+}
+
+.hero-buttons .btn {
+    border: none;
+    padding: 1rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btn-find-out {
+    background-color: #F1A501;
+    color: #fff;
+    box-shadow: 0 15px 30px rgba(241, 165, 1, 0.25);
+}
+
+.btn-play-demo {
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    color: #686D77;
+    margin-left: 2rem;
+}
+
+.play-icon {
+    width: 52px;
+    height: 52px;
+    margin-right: 1rem;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+}
+
+.hero-image {
+    max-width: 100%;
+}
+
+.plane-1 {
+    position: absolute;
+    top: 15%;
+    left: 45%;
+    width: 120px;
+}
+
+.plane-2 {
+    position: absolute;
+    top: 25%;
+    right: 15%;
+    width: 90px;
+}
+
+@media (max-width: 992px) {
+    .hero-section {
+        background-image: none;
+        text-align: center;
+        padding-top: 2rem;
+    }
+
+    .hero-paragraph {
+        max-width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        margin-top: 3rem;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .plane-1, .plane-2 {
+        display: none;
+    }
+
+    .navbar-nav {
+        text-align: center;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-heading {
+        font-size: 3.5rem;
+    }
+}
+
+
+
+
+/* --- Services Section ---  page 3 css*/
+.services-section {
+    padding-top: 3rem;
+    padding-bottom: 6rem;
+    position: relative;
+}
+
+.section-title {
+    font-size: 3.125rem;
+    font-weight: 700;
+}
+
+.service-card {
+    padding: 3rem 2rem;
+    border-radius: 36px;
+    background-color: #fff;
+    transition: all 0.3s ease-in-out;
+}
+
+.service-icon {
+    height: 60px;
+    margin-bottom: 1.5rem;
+}
+
+.service-card .card-title {
+    color: #1E1D4C;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.service-card .card-text {
+    color: #5E6282;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Updated hover effect for all cards */
+.service-card:hover {
+    box-shadow: 0 30px 50px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
+}
+
+
+/* --- Destinations Section --- page 3 */
+.destinations-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.destination-card {
+    background-color: #fff;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.07);
+    overflow: hidden; /* Ensures the image corners are rounded */
+    transition: all 0.3s ease-in-out;
+}
+
+.destination-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.1);
+}
+
+.destination-card .card-img-top {
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* Ensures images are cropped nicely */
+}
+
+.destination-card .card-body {
+    padding: 1.5rem;
+    color: #5E6282;
+}
+
+.destination-name,
+.destination-price {
+    font-weight: 500;
+}
+
+.trip-icon {
+    width: 16px;
+    height: 16px;
+    margin-right: 0.75rem;
+}
+
+
+/* --- Booking Steps Section --- */
+.booking-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.step-icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.25rem;
+}
+
+.step-icon.yellow { background-color: #F0BB1F; }
+.step-icon.red { background-color: #F15A2B; }
+.step-icon.blue { background-color: #006380; }
+
+.step-title {
+    font-weight: 700;
+    color: #5E6282;
+}
+
+/* --- Decorative Trip Card --- page 4*/
+.trip-card-wrapper {
+    position: relative;
+    padding: 1.5rem;
+}
+
+.trip-card {
+    background-color: #fff;
+    border-radius: 26px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    padding: 1.25rem;
+}
+
+.trip-image {
+    width: 100%;
+    border-radius: 24px;
+    margin-bottom: 1.5rem;
+}
+
+.trip-card-body h5 {
+    font-weight: 500;
+    color: #080809;
+}
+
+.trip-icons i {
+    margin-right: 1rem;
+    color: #84829A;
+}
+
+.ongoing-trip-card {
+    position: absolute;
+    bottom: 50px;
+    right: -20px;
+    background-color: #fff;
+    padding: 0.75rem;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.ongoing-trip-card img {
+    border-radius: 50%;
+}
+
+.ongoing-trip-card h6 {
+    color: #080809;
+    font-weight: 500;
+}
+
+.ongoing-trip-card .progress-bar {
+    background-color: #8A79DF;
+}
+
+
+/* page 5 */
+/* --- Testimonials Section --- */
+.testimonials-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.testimonial-carousel-wrapper {
+    position: relative;
+}
+
+.testimonial-card {
+    position: relative;
+    padding: 2rem;
+    padding-left: 2.5rem;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+    color: #5E6282;
+    margin-left: 1.5rem;
+    margin-top: 2rem;
+}
+
+.testimonial-author-img {
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+.testimonial-card h5 {
+    color: #181E4B;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+/* --- Vertical Carousel Overrides --- */
+/* 1. Hide default horizontal controls */
+#testimonialCarousel .carousel-control-prev-icon,
+#testimonialCarousel .carousel-control-next-icon {
+    display: none;
+}
+
+/* 2. Custom vertical controls */
+.carousel-controls-vertical {
+    position: absolute;
+    top: 50%;
+    right: -3rem;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+}
+
+.carousel-controls-vertical .carousel-control-prev,
+.carousel-controls-vertical .carousel-control-next {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: #3E2E4D;
+    background: none;
+    border: none;
+    opacity: 1;
+}
+
+.carousel-controls-vertical .carousel-control-next {
+    margin-top: 1rem;
+    color: #181E4B;
+}
+
+/* 4. Vertical sliding animation */
+.carousel-item-next,
+.carousel-item-prev,
+.carousel-item.active {
+    transition: transform .6s ease-in-out;
+}
+
+.carousel-item-next,
+.carousel-item-prev {
+    position: absolute;
+    width: 100%;
+}
+
+.carousel-item-next.carousel-item-start,
+.active.carousel-item-end {
+    transform: translateY(-100%);
+}
+
+.carousel-item-prev.carousel-item-end,
+.active.carousel-item-start {
+    transform: translateY(100%);
+}
+
+/* page 6 */
+/* --- Partners Section --- */
+.partners-section {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.partners-grid {
+    gap: 2rem; /* Adds space between logos */
+}
+
+.partner-logo {
+    display: inline-block;
+    /* The "padding: 1rem;" that created the white box has been removed. */
+    border-radius: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.partner-logo img {
+    max-height: 25px; /* Normalize logo height */
+    filter: grayscale(100%);
+    opacity: 0.6;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Hover effect for all logos */
+.partner-logo:hover {
+    transform: translateY(-5px);
+    /* The box-shadow is now applied without padding, removing the white box */
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.partner-logo:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* Special style for the active/center logo */
+.partner-logo.active-logo {
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.partner-logo.active-logo img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+
+/* page 7 */
+/* --- Subscribe Section --- */
+.subscribe-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+.subscribe-block {
+    position: relative;
+    padding: 4rem 2rem;
+    background-color: #F9F7FE;
+    border-radius: 129px 20px 20px 20px;
+    overflow: hidden;
+}
+
+.subscribe-block::before {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: -150px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(92, 99, 248, 0.1) 0%, rgba(92, 99, 248, 0) 70%);
+}
+
+.send-icon-wrapper {
+    position: absolute;
+    top: -1.5rem;
+    right: -1.5rem;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #747DEF 0%, #5E3BE1 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 1.5rem;
+    transform: rotate(15deg); /* Rotates the circle */
+}
+
+/* This is the critical rule that fixes the icon */
+.send-icon-wrapper i {
+    transform: rotate(-15deg); /* Counter-rotates the icon to keep it upright */
+}
+
+.subscribe-heading {
+    color: #5E6282;
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 1.6;
+    position: relative;
+    z-index: 1;
+}
+
+.subscribe-form .input-group {
+    max-width: 400px;
+}
+
+.subscribe-form .form-control {
+    background-color: #fff;
+    border: none;
+    padding: 1.25rem 1rem;
+    border-radius: 10px !important;
+}
+
+.subscribe-form .form-control:focus {
+    box-shadow: none;
+    background-color: #fff;
+}
+
+.subscribe-form .input-group-text {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    color: #39425D;
+}
+
+.subscribe-form .form-control {
+    padding-left: 3rem; /* Make space for the icon */
+}
+
+.btn-subscribe {
+    background: linear-gradient(180deg, #FF946D 0%, #FF7D68 100%);
+    color: #fff;
+    padding: 1.25rem 2.5rem;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* page 8 */
+/* --- Footer --- */
+.site-footer {
+    padding-top: 6rem;
+    padding-bottom: 2rem;
+    color: #5E6282;
+}
+
+.footer-logo {
+    font-size: 2.75rem;
+    font-weight: 500;
+    color: #181E4B;
+    margin-bottom: 1rem;
+}
+
+.site-footer h5 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #080809;
+    margin-bottom: 1.5rem;
+}
+
+.site-footer ul li {
+    margin-bottom: 0.75rem;
+}
+
+.site-footer ul a {
+    color: #5E6282;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.site-footer ul a:hover {
+    color: #181E4B;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 41px;
+    height: 41px;
+    background-color: #fff;
+    border-radius: 50%;
+    margin-right: 1.5rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    color: #080809;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-3px);
+}
+
+/* Special gradient border for Instagram icon */
+.instagram-icon {
+    background: radial-gradient(circle at 33% 100%, #FED373 4%, #F15245 30%, #D92E7F 62%, #9B36B7 85%, #515ECF);
+    color: #fff;
+}
+
+.app-discover {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: #5E6282;
+    margin-bottom: 1rem;
+}
+
+.app-store-img {
+    height: 40px;
+    transition: transform 0.3s ease;
+}
+
+.app-store-img:hover {
+    transform: translateY(-3px);
+}
+
+.footer-copyright {
+    color: #5E6282;
+}
